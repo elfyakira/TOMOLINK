@@ -10,6 +10,7 @@
 | 作成日 | 2026-02-15 |
 | 制作方式 | カンプ版（デザインカンプから実装） |
 | カンプフォルダ | C:\Users\tench\Downloads\TOMO LINK HPデザイン |
+| GitHubリポジトリ | https://github.com/elfyakira/TOMOLINK |
 | 特記事項 | ヒアリングシートなし。ほぼすべてプレースホルダー。 |
 
 ## カンプ版 厳守事項
@@ -43,7 +44,7 @@
 英語見出しの一部文字がオレンジアクセント:
 ```tsx
 // 例: Mission
-<h2>M<span className="text-orange-500">iss</span>ion</h2>
+<h2>M<span className="text-primary">iss</span>ion</h2>
 ```
 
 ## ヘッダー仕様
@@ -67,33 +68,68 @@
 |---------|------|
 | data/composition.md | カンプ分析結果（実装の詳細仕様） |
 | data/hearing.json | ヒアリング抽出JSON（最小限） |
+| data/site.json | サイトデータ（企業情報、サービス、ニュース等） |
 | SEO_LLMO_GUIDE.md | SEO・LLMO実装ガイド（最終フェーズで使用） |
 
 ## 実装状況
 
-| ページ | 状態 | 備考 |
-|--------|------|------|
-| TOP | 未着手 | |
-| Mission | 未着手 | ほぼプレースホルダー |
-| Company | 未着手 | ほぼプレースホルダー |
-| Services | 未着手 | ほぼプレースホルダー |
-| Blog | 未着手 | プレースホルダー |
-| Career | 未着手 | プレースホルダー |
-| Contact | 未着手 | ボタン文言プレースホルダー |
+| ページ | 状態 | ファイル | 備考 |
+|--------|------|----------|------|
+| TOP | 完了 | src/app/page.tsx | ヒーロー、Mission、What We Do、Services、Blog、Career セクション |
+| Mission | 完了 | src/app/mission/page.tsx | 代表メッセージ、Our Mission、Our Vision（プレースホルダー） |
+| Company | 完了 | src/app/company/page.tsx | 会社概要テーブル（ほぼプレースホルダー） |
+| Services | 完了 | src/app/services/page.tsx | 4サービス一覧（プレースホルダー） |
+| Blog | 完了 | src/app/blog/page.tsx | 記事一覧（プレースホルダー） |
+| Career | 完了 | src/app/career/page.tsx | Value セクション（プレースホルダー） |
+| Contact | 完了 | src/app/contact/page.tsx | フォーム（ボタン文言プレースホルダー「aaaaaa」） |
+| Header | 完了 | src/components/Header.tsx | PC/SP対応、透過→白背景スクロール |
+| Footer | 完了 | src/components/Footer.tsx | CTAカード2枚（Career/Contact） |
+
+## ページURL構成
+
+| ページ | URL |
+|--------|-----|
+| TOP | / |
+| Mission | /mission |
+| Company | /company |
+| Services | /services |
+| Blog | /blog |
+| Career | /career |
+| Contact | /contact |
+| Privacy | /privacy |
+
+## 開発コマンド
+
+```bash
+# 開発サーバー起動
+npm run dev
+
+# ビルド
+npm run build
+
+# 型チェック
+npx tsc --noEmit
+```
 
 ## 次にやること
 
-1. data/composition.md を読んで全体像を把握
-2. TOPページから実装開始
-3. **プレースホルダー（aaaa、たいとる、入れる等）はすべてそのまま実装**
-4. 全ページ実装完了後、SEO_LLMO_GUIDE.md に従ってSEO・LLMO対策を実施
+1. **画像の差し替え**: プレースホルダー画像を実際の画像に差し替え
+2. **テキストの差し替え**: クライアントから正式なテキストを受領後、プレースホルダーを置換
+3. **SEO・LLMO対策**: 下記チェックリスト参照
 
 ### 最終フェーズ: SEO・LLMO対策（必須）
 
 - [ ] robots.txt 作成
 - [ ] sitemap.ts 作成
-- [ ] 全ページに metadata（title, description）設定
-- [ ] JSON-LD 構造化データ設置
-- [ ] 見出し構造の最適化（h1 > h2 > h3）
-- [ ] 画像の alt 属性設定
-- [ ] 型チェック（npx tsc --noEmit）
+- [x] 全ページに metadata（title, description）設定
+- [x] JSON-LD 構造化データ設置（layout.tsx）
+- [x] 見出し構造の最適化（h1 > h2 > h3）
+- [ ] 画像の alt 属性設定（実画像差し替え時）
+- [x] 型チェック（npx tsc --noEmit）通過済み
+- [x] ビルド（npm run build）通過済み
+
+## 注意事項
+
+- プレースホルダーテキスト（「aaaa」「たいとる」「入れる」等）は意図的にそのまま実装しています
+- クライアントから正式なテキストを受領後に差し替えてください
+- 画像は現在CSSで描画したプレースホルダー（丘と雲のイラスト風）を使用しています
