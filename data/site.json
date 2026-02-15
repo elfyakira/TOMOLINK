@@ -1,18 +1,18 @@
 {
   "company": {
-    "name": "",
-    "nameShort": "",
-    "nameEn": "",
-    "id": "",
-    "ceo": "",
-    "established": "",
+    "name": "TOMO LINK",
+    "nameShort": "TOMO LINK",
+    "nameEn": "tomolink",
+    "id": "aaaaaaaa",
+    "ceo": "入れる",
+    "established": "入れる",
     "capital": "",
     "revenue": "",
     "employees": "",
-    "business": "",
+    "business": "いれる\nいれる\n入れる",
     "license": "",
-    "catchphrase": "",
-    "mission": ""
+    "catchphrase": "納得できる選択を、一緒に。",
+    "mission": "私たちは、「正解を教えるコンサル」ではありません。\n\n社会保険や相続など、専門的な視点で整理しながらも、人生全体やライフスタイル、うまく言葉にできない想いも含めてちゃんと話を聞いて「一緒に考える」。\n\n相談が終わる頃には、少し気持ちが軽くなり、「これでいい」と前を向ける。\n\nそんな時間と選択肢を届けること。\nそれが、私たちのミッションです。"
   },
   "contact": {
     "phone": "",
@@ -27,7 +27,7 @@
     "headquarters": {
       "name": "本社",
       "zipCode": "",
-      "address": "",
+      "address": "愛知県名古屋市　ピン",
       "access": "",
       "mapUrl": ""
     },
@@ -42,10 +42,10 @@
     "logoOnly": "/images/logo-only.png"
   },
   "seo": {
-    "siteUrl": "https://example.com",
-    "titleSuffix": "",
-    "defaultTitle": "",
-    "defaultDescription": ""
+    "siteUrl": "https://tomolink.jp",
+    "titleSuffix": " | TOMO LINK",
+    "defaultTitle": "TOMO LINK | 納得できる選択を、一緒に。",
+    "defaultDescription": "TOMO LINKは、コンサルティング事業、人生キャリアメンタルサポート、物販代理店事業、サロン店舗運営などを通じて、お客様の納得できる選択をサポートします。"
   },
   "stats": {
     "yearsInBusiness": "",
@@ -54,12 +54,74 @@
     "retentionRate": ""
   },
   "history": [],
-  "services": [],
+  "services": [
+    {
+      "id": "consulting",
+      "title": "コンサルティング事業",
+      "description": "たいとる",
+      "image": "/images/service-01.jpg"
+    },
+    {
+      "id": "career-support",
+      "title": "人生キャリアメンタルサポート",
+      "description": "たいとる",
+      "image": "/images/service-02.jpg"
+    },
+    {
+      "id": "sales-agency",
+      "title": "物販代理店事業",
+      "description": "たいとる",
+      "image": "/images/service-03.jpg"
+    },
+    {
+      "id": "salon",
+      "title": "サロン店舗運営その他",
+      "description": "たいとる",
+      "image": "/images/service-04.jpg"
+    }
+  ],
   "works": [],
-  "news": [],
+  "news": [
+    {
+      "date": "",
+      "category": "aaaaa",
+      "title": "aaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaa",
+      "slug": "news-1"
+    },
+    {
+      "date": "",
+      "category": "aaaaa",
+      "title": "aaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaa",
+      "slug": "news-2"
+    },
+    {
+      "date": "",
+      "category": "aaaaa",
+      "title": "aaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaa",
+      "slug": "news-3"
+    },
+    {
+      "date": "",
+      "category": "aaaaa",
+      "title": "aaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaa",
+      "slug": "news-4"
+    },
+    {
+      "date": "",
+      "category": "aaaaa",
+      "title": "aaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaa",
+      "slug": "news-5"
+    },
+    {
+      "date": "",
+      "category": "aaaaa",
+      "title": "aaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaa",
+      "slug": "news-6"
+    }
+  ],
   "recruit": {
-    "catchphrase": "",
-    "subCatchphrase": "",
+    "catchphrase": "aaaaaaaaaa aaaaaaaaaa",
+    "subCatchphrase": "aaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaa",
     "data": [],
     "benefits": {
       "vacation": [],
@@ -71,12 +133,50 @@
       "midCareer": { "title": "", "items": [] }
     },
     "faq": [],
-    "interviews": []
+    "interviews": [],
+    "values": [
+      {
+        "title": "aaaaa",
+        "description": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "title": "aaaaa",
+        "description": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "title": "aaaaa",
+        "description": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "title": "aaaaa",
+        "description": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      }
+    ]
   },
   "ceo": {
-    "name": "",
-    "title": "",
-    "image": "",
-    "message": []
+    "name": "伊藤 ともみ",
+    "title": "役職記載",
+    "image": "/images/ceo.jpg",
+    "message": [
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaaaaaaa"
+    ]
+  },
+  "missionVision": {
+    "mission": {
+      "title": "たいとる",
+      "description": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaa"
+    },
+    "vision": {
+      "title": "たいとる",
+      "description": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaa"
+    }
   }
 }

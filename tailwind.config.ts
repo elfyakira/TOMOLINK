@@ -9,14 +9,17 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Brand Colors
-        navy: {
-          DEFAULT: "#1a3a5c",
-          dark: "#152e4a",
+        // TOMO LINK Brand Colors
+        primary: {
+          DEFAULT: "#E86A33",
+          dark: "#D55A23",
+        },
+        secondary: {
+          DEFAULT: "#F5A623",
         },
         accent: {
-          DEFAULT: "#e67635",
-          dark: "#d56025",
+          DEFAULT: "#4A90A4",
+          dark: "#3D7A8C",
         },
         // Text Colors
         text: {
@@ -26,8 +29,12 @@ const config: Config = {
         },
         // Background Colors
         bg: {
-          light: "#f5f5f5",
+          light: "#F7F9FC",
           white: "#ffffff",
+        },
+        // Footer
+        footer: {
+          DEFAULT: "#3D4F5F",
         },
         // Border Colors
         border: {
@@ -72,7 +79,7 @@ const config: Config = {
         "narrow": "800px",
       },
       borderRadius: {
-        "btn": "4px",
+        "btn": "9999px",
       },
       boxShadow: {
         "header": "0 2px 8px rgba(0, 0, 0, 0.08)",

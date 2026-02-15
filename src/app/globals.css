@@ -2,11 +2,12 @@
 @import "tailwindcss";
 
 @theme {
-  /* Brand Colors */
-  --color-navy: #1a3a5c;
-  --color-navy-dark: #152e4a;
-  --color-accent: #e67635;
-  --color-accent-dark: #d56025;
+  /* TOMO LINK Brand Colors */
+  --color-primary: #E86A33;
+  --color-primary-dark: #D55A23;
+  --color-secondary: #F5A623;
+  --color-accent: #4A90A4;
+  --color-accent-dark: #3D7A8C;
 
   /* Text Colors */
   --color-text-primary: #333333;
@@ -14,8 +15,11 @@
   --color-text-muted: #999999;
 
   /* Background Colors */
-  --color-bg-light: #e0e0e0;
+  --color-bg-light: #F7F9FC;
   --color-bg-white: #ffffff;
+
+  /* Footer */
+  --color-footer: #3D4F5F;
 
   /* Border Colors */
   --color-border: #e0e0e0;
@@ -32,7 +36,7 @@
   --width-narrow: 800px;
 
   /* Border Radius */
-  --radius-btn: 4px;
+  --radius-btn: 9999px;
 
   /* Box Shadow */
   --shadow-header: 0 2px 8px rgba(0, 0, 0, 0.08);
@@ -58,17 +62,17 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background-color: var(--color-accent);
+  background-color: var(--color-primary);
   color: white;
   padding: 1rem 2rem;
   border-radius: var(--radius-btn);
-  font-weight: 600;
-  font-size: 1rem;
+  font-weight: 500;
+  font-size: 0.875rem;
   transition: background-color 0.2s;
 }
 
 .btn-primary:hover {
-  background-color: var(--color-accent-dark);
+  background-color: var(--color-primary-dark);
 }
 
 .btn-secondary {
@@ -76,16 +80,17 @@ body {
   align-items: center;
   justify-content: center;
   background-color: transparent;
-  color: var(--color-navy);
-  border: 1px solid var(--color-navy);
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary);
   padding: 0.75rem 1.5rem;
   border-radius: var(--radius-btn);
-  font-size: 1rem;
-  transition: background-color 0.2s;
+  font-size: 0.875rem;
+  transition: background-color 0.2s, color 0.2s;
 }
 
 .btn-secondary:hover {
-  background-color: rgba(26, 58, 92, 0.05);
+  background-color: var(--color-primary);
+  color: white;
 }
 
 .btn-outline-white {
@@ -97,7 +102,7 @@ body {
   border: 1px solid white;
   padding: 1rem 2rem;
   border-radius: var(--radius-btn);
-  font-size: 1rem;
+  font-size: 0.875rem;
   transition: background-color 0.2s;
 }
 
@@ -109,13 +114,13 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 0.25rem;
-  color: var(--color-navy);
-  font-weight: 600;
+  color: var(--color-primary);
+  font-weight: 500;
   transition: color 0.2s;
 }
 
 .text-link:hover {
-  color: var(--color-accent);
+  color: var(--color-primary-dark);
 }
 
 .text-link::after {
@@ -124,8 +129,8 @@ body {
 
 .section-label {
   font-size: 0.875rem;
-  font-weight: 600;
-  color: var(--color-accent);
+  font-weight: 500;
+  color: var(--color-primary);
   letter-spacing: 0.1em;
   margin-bottom: 1rem;
 }
@@ -151,8 +156,16 @@ body {
   max-width: var(--width-narrow);
 }
 
-@utility bg-navy {
-  background-color: var(--color-navy);
+@utility bg-primary {
+  background-color: var(--color-primary);
+}
+
+@utility bg-primary-dark {
+  background-color: var(--color-primary-dark);
+}
+
+@utility bg-secondary {
+  background-color: var(--color-secondary);
 }
 
 @utility bg-accent {
@@ -163,8 +176,16 @@ body {
   background-color: var(--color-bg-light);
 }
 
-@utility text-navy {
-  color: var(--color-navy);
+@utility bg-footer {
+  background-color: var(--color-footer);
+}
+
+@utility text-primary {
+  color: var(--color-primary);
+}
+
+@utility text-primary-dark {
+  color: var(--color-primary-dark);
 }
 
 @utility text-accent {
