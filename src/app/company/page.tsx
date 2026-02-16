@@ -32,7 +32,7 @@ export default function CompanyPage() {
       <section className="bg-white py-16 lg:py-24">
         <div className="max-w-container mx-auto px-6 lg:px-12">
           <h1 className="text-4xl lg:text-5xl font-light text-text-primary">
-            <span className="text-primary">Comp</span>any
+            Com<span className="text-primary">pa</span>ny
           </h1>
           <p className="text-sm text-text-secondary mt-2">会社概要</p>
         </div>

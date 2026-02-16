@@ -42,7 +42,7 @@ export default function CareerPage() {
             {/* 左側: タイトル */}
             <div className="lg:w-1/3">
               <h2 className="text-3xl lg:text-4xl font-light text-text-primary">
-                <span className="text-primary">Val</span>ue
+                V<span className="text-primary">al</span>ue
               </h2>
               <p className="text-sm text-text-secondary mt-2">バリュー</p>
             </div>

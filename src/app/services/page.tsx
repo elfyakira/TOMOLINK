@@ -15,7 +15,7 @@ export default function ServicesPage() {
       <section className="bg-white py-16 lg:py-24">
         <div className="max-w-container mx-auto px-6 lg:px-12">
           <h1 className="text-4xl lg:text-5xl font-light text-text-primary">
-            Serv<span className="text-primary">ice</span>s
+            Ser<span className="text-primary">vi</span>ces
           </h1>
           <p className="text-sm text-text-secondary mt-2">事業内容</p>
         </div>
@@ -50,7 +50,7 @@ export default function ServicesPage() {
             {services.map((service, index) => (
               <div
                 key={service.id}
-                className="flex flex-col lg:flex-row gap-8 lg:gap-16 items-start"
+                className="flex flex-col lg:flex-row gap-8 lg:gap-16 items-start pt-16 lg:pt-24 border-t border-gray-200 first:border-t-0 first:pt-0"
               >
                 {/* テキスト */}
                 <div className="w-full lg:w-1/2 order-2 lg:order-1">

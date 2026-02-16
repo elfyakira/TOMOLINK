@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState, useEffect } from "react";
+import { usePathname } from "next/navigation";
 
 const navItems = [
   { label: "Mission", href: "/mission" },
@@ -14,6 +15,7 @@ const navItems = [
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const pathname = usePathname();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -60,17 +62,24 @@ export default function Header() {
 
           {/* PC Navigation */}
           <nav className="flex items-center gap-8">
-            {navItems.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                className={`text-[15px] transition-colors duration-200 hover:text-primary ${
-                  isScrolled ? "text-text-primary" : "text-white"
-                }`}
-              >
-                {item.label}
-              </Link>
-            ))}
+            {navItems.map((item) => {
+              const isActive = pathname === item.href;
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className={`text-[15px] transition-colors duration-200 hover:text-primary ${
+                    isActive
+                      ? "text-primary"
+                      : isScrolled
+                      ? "text-text-primary"
+                      : "text-white"
+                  }`}
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
             <Link
               href="/contact"
               className="bg-primary text-white px-8 py-3 rounded-btn text-sm font-medium transition-colors duration-200 hover:bg-primary-dark ml-4"
@@ -134,16 +143,21 @@ export default function Header() {
         aria-label="モバイルナビゲーション"
       >
         <div className="pt-16">
-          {navItems.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className="block h-14 leading-[56px] px-6 text-lg text-text-primary border-b border-gray-100 transition-colors hover:text-primary"
-              onClick={() => setIsMenuOpen(false)}
-            >
-              {item.label}
-            </Link>
-          ))}
+          {navItems.map((item) => {
+            const isActive = pathname === item.href;
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                className={`block h-14 leading-[56px] px-6 text-lg border-b border-gray-100 transition-colors hover:text-primary ${
+                  isActive ? "text-primary" : "text-text-primary"
+                }`}
+                onClick={() => setIsMenuOpen(false)}
+              >
+                {item.label}
+              </Link>
+            );
+          })}
           <div className="px-6 py-6">
             <Link
               href="/contact"

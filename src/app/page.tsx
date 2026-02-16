@@ -264,7 +264,7 @@ function BlogSection() {
           </div>
 
           {/* 右側: タイトル */}
-          <div className="lg:w-1/3 lg:order-first">
+          <div className="lg:w-1/3">
             <h2 className="text-3xl lg:text-4xl font-light text-text-primary">
               Bl<span className="text-primary">og</span>
             </h2>
